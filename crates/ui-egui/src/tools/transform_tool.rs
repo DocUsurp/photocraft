@@ -49,7 +49,7 @@ pub(crate) use begin::{begin_content_aware, begin_from_controls, begin_path_targ
 use clip::ClipSource;
 pub(crate) use commit::apply_waiting_warp;
 pub(crate) use commit::{
-    COMMIT_FIRST, SAVE_FOR_WEB, TASK_BAR_CLICK, answer_live_shape, before_save, commit_for_save, committing, greys_layer_menu, points_preset,
+    COMMIT_FIRST, SAVE_FOR_WEB, TASK_BAR_CLICK, answer_live_shape, before_save, commit_for_save, committing, greys_layer_menu, on_screen, points_preset,
     transform_document, unsaved_transform, work_path_preset,
 };
 pub use commit::{apply_box, apply_click, auto_commit, cancel, commit, end_if_left, follow_edits, intercept, is_enabled, on_job_event};
@@ -744,6 +744,9 @@ mod smart_object_reopen_bar_tests;
 
 #[cfg(test)]
 mod position_decimals_tests;
+
+#[cfg(test)]
+mod distorted_box_fields_tests;
 
 #[cfg(test)]
 mod distorted_box_position_tests;
